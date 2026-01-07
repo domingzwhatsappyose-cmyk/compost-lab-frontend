@@ -1,0 +1,22 @@
+:root {
+  font-family: 'Segoe UI', sans-serif;
+  color-scheme: light;
+  background-color: white;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  min-height: 100vh;
+  display: block;
+  background-color: white;
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}

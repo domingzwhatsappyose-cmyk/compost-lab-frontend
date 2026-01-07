@@ -1,0 +1,162 @@
+:root {
+  --primary-color: #2e7d32; /* Verde Bosque */
+  --secondary-color: #43a047; /* Verde Claro */
+  --accent-color: #ff6f00; /* Naranja para contrastes */
+  --bg-color: #f0f2f5; /* Gris muy clarito de fondo */
+  --card-bg: #ffffff;
+  --text-dark: #333333;
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  background-color: var(--bg-color);
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-dark);
+}
+
+.dashboard-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  color: var(--primary-color);
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+}
+
+.header p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* --- TARJETA DE ESTADO (SEMÁFORO) --- */
+.status-card {
+  padding: 25px;
+  border-radius: 15px;
+  color: white;
+  text-align: center;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.status-card:hover {
+  transform: translateY(-2px);
+}
+
+.status-card h2 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.ratio-badge {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 5px 15px;
+  border-radius: 20px;
+  margin-top: 10px;
+  display: inline-block;
+  font-weight: bold;
+}
+
+/* --- FORMULARIO --- */
+.form-card {
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+select, input {
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+  
+  /* AGREGA ESTAS 2 LÍNEAS: */
+  background-color: white;  /* <--- Fondo blanco a fuerza */
+  color: #333;              /* <--- Letra oscura */
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+select, input {
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+select:focus, input:focus {
+  border-color: var(--primary-color);
+}
+
+select { flex: 2; }
+input { flex: 1; }
+
+.btn-add {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-add:hover {
+  background-color: var(--secondary-color);
+}
+
+/* --- GRID DE MATERIALES --- */
+.grid-title {
+  color: #555;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.materials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.material-card {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  border-top: 5px solid transparent; /* Línea de color arriba */
+  transition: transform 0.2s;
+}
+
+.material-card:hover {
+  transform: translateY(-5px); /* Efecto de elevación */
+}
+
+.card-verde { border-top-color: #66bb6a; }
+.card-cafe { border-top-color: #8d6e63; }
+
+.material-icon { font-size: 2rem; display: block; margin-bottom: 10px; }
